@@ -28,3 +28,9 @@ The issue text is written by formula, for example "40% done vs 81% of time used;
 Built with openpyxl (`build_tracker.py`) and checked with a full LibreOffice recalculation: 274 formulas, zero errors. Works in Excel 2010 or later (INDEX/MATCH, COUNTIFS; no dynamic arrays).
 
 *Sample data only: deliverables are illustrative, not real company work. Tamzid Mashrur Ahmed, December 2026*
+
+## Rebuild
+
+```
+python build_tracker.py Priority_Deliverables_Tracker.xlsx   # needs openpyxl
+```

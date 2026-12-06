@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Tamzid Mashrur Ahmed - data analyst in Dhaka. Data analysis, business analysis, data management, product, banking and MFS. Case studies in credit risk, survey data pipelines and financial analysis.">
+<meta name="description" content="Tamzid Mashrur Ahmed - data analyst in Dhaka. Data analysis, business analysis, data management, product, banking and MFS. Case studies in telecom benchmarking, credit risk, survey data pipelines and financial analysis.">
 <meta name="author" content="Tamzid Mashrur Ahmed">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tamzid Mashrur Ahmed | Data Analyst">
-<meta property="og:description" content="Tamzid Mashrur Ahmed - data analyst in Dhaka. Data analysis, business analysis, data management, product, banking and MFS. Case studies in credit risk, survey data pipelines and financial analysis.">
+<meta property="og:description" content="Tamzid Mashrur Ahmed - data analyst in Dhaka. Data analysis, business analysis, data management, product, banking and MFS. Case studies in telecom benchmarking, credit risk, survey data pipelines and financial analysis.">
 <meta name="theme-color" content="#0b1522">
 <style>body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
 <title>Tamzid Mashrur Ahmed</title>
@@ -138,6 +138,10 @@ section.block { padding-block: 72px; border-bottom: 1px solid var(--line); }
 .log { font: 400 12.5px/1.75 var(--mono); color: var(--fg-muted); margin: 0; white-space: pre-wrap; overflow-x: auto; }
 .log b { color: var(--good); font-weight: 500; }
 .log .hi { color: var(--fg); }
+.log b.flag { color: var(--accent-2); }
+.links { display: flex; flex-wrap: wrap; gap: 8px 18px; font: 500 13px/1.4 var(--mono); }
+.links a::after { content: " \2197"; }
+.share-chart .fill { opacity: 0.55; }
 
 .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .kpi { border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 4px; }
@@ -278,6 +282,7 @@ footer { color: var(--fg-muted); font-size: 13px; padding-block: 0 40px; }
         <h3>Turning findings into levers</h3>
         <p>I size the business effect of a finding before proposing what to change, whether that is a lending cutoff or a financing offer.</p>
         <ul>
+          <li>Telecom peer benchmarking and revenue scenarios</li>
           <li>Loan vs. lease financing analysis for EV batteries</li>
           <li>Underwriting levers from credit risk drivers</li>
           <li>Bank and financial institution trend analysis at BSEC</li>
@@ -355,6 +360,44 @@ footer { color: var(--fg-muted); font-size: 13px; padding-block: 0 40px; }
 
     <article class="case">
       <div class="case-copy">
+        <p class="meta">Independent project &middot; public data &middot; December 2026</p>
+        <h3>Benchmarking Bangladesh's mobile operators, and what it means for revenue</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>Where does Robi lead and trail Grameenphone and Banglalink, and what revenue range is realistic for FY2026 and FY2027? Management needs an answer built on checked numbers, not headlines.</dd></div>
+          <div><dt>What I did</dt><dd>Compiled FY2025 and 2026 figures from company results, the VEON annual report and BTRC subscriber statistics, and labelled each as fact, estimate or hypothesis. Reconciled the data before using it, built peer ratios and an Excel scenario and sensitivity model, and wrote a 7-slide management deck that leads with the conclusion.</dd></div>
+          <div><dt>Result</dt><dd>Robi took 35.6% of new subscribers in Jan&ndash;Sep 2026 against a 30.8% share of the base, and 77.5% of its users are on data (GP 58.1%). Its PAT margin is half GP's (9.4% vs 18.7%). A validation check showed GP's reported ARPU misses its revenue by 3.6%, so the like-for-like revenue gap per subscriber is BDT 10.7 a month, twice the headline ARPU gap. FY2026 revenue lands at BDT 105.9&ndash;107.5bn.</dd></div>
+        </dl>
+        <div class="stack"><span>Excel</span><span>PowerPoint</span><span>Python</span><span>Scenario analysis</span><span>Benchmarking</span><span>Desktop research</span></div>
+        <div class="links">
+          <a href="Telecom_Peer_Benchmark_Project/Telecom_Peer_Benchmark_Deck.pdf" target="_blank" rel="noopener">View deck (PDF)</a>
+          <a href="Telecom_Peer_Benchmark_Project/Telecom_Peer_Benchmark_Model.xlsx">Excel model</a>
+          <a href="https://github.com/tamzid29/tamzid29.github.io/tree/main/Telecom_Peer_Benchmark_Project" target="_blank" rel="noopener">Code &amp; README</a>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="panel">
+          <p class="panel-title">Share of net additions, Jan&ndash;Sep 2026</p>
+          <div class="chart share-chart" role="img" aria-label="Share of net additions vs share of subscribers in January 2026: Grameenphone 50.6% vs 45.4%, Robi 35.6% vs 30.8%, Banglalink 12.0% vs 20.1%, Teletalk 1.8% vs 3.7%.">
+            <div class="bar-row"><span class="lbl">Grameenphone</span><span class="track"><span class="fill" style="width:84.3%"></span><span class="oracle" style="left:75.7%"></span></span><span class="val">50.6%</span></div>
+            <div class="bar-row best"><span class="lbl">Robi</span><span class="track"><span class="fill" style="width:59.3%"></span><span class="oracle" style="left:51.3%"></span></span><span class="val">35.6%</span></div>
+            <div class="bar-row"><span class="lbl">Banglalink</span><span class="track"><span class="fill" style="width:20%"></span><span class="oracle" style="left:33.5%"></span></span><span class="val">12.0%</span></div>
+            <div class="bar-row"><span class="lbl">Teletalk</span><span class="track"><span class="fill" style="width:3%"></span><span class="oracle" style="left:6.1%"></span></span><span class="val">1.8%</span></div>
+            <div class="axis"><span></span><span class="ticks"><span style="left:0">0%</span><span style="left:25%">15%</span><span style="left:50%">30%</span><span style="left:75%">45%</span><span style="left:100%">60%</span></span><span></span></div>
+          </div>
+          <p class="legend"><span><i></i>Share of subscriber base, Jan 2026</span></p>
+        </div>
+        <div class="panel">
+          <p class="panel-title">Checks run before any conclusion</p>
+<pre class="log"><b>PASS</b>  operator sums = BTRC totals   Jan, Jun, Sep
+<b>PASS</b>  Robi ARPU x subs vs revenue   -0.1%
+<b class="flag">FLAG</b>  GP ARPU x subs vs revenue     -3.6%
+<span class="hi">&rarr; compare revenue per subscriber, confirm definitions</span></pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-copy">
         <p class="meta">MS thesis &middot; Jahangirnagar University &middot; prepared for Q1 journal submission</p>
         <h3>Explainable machine learning for credit risk in Bangladeshi banks</h3>
         <dl>
@@ -410,6 +453,41 @@ footer { color: var(--fg-muted); font-size: 13px; padding-block: 0 40px; }
         <div class="panel">
           <p class="panel-title">How each survey round runs</p>
           <div class="flow"><span>Design in SurveyCTO</span><i>&rarr;</i><span>Train team</span><i>&rarr;</i><span>Daily quality checks</span><i>&rarr;</i><span>Reconcile to sample</span><i>&rarr;</i><span>Analyse &amp; brief</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-copy">
+        <p class="meta">Independent project &middot; Excel &middot; December 2026</p>
+        <h3>A priority tracker that writes the weekly exception report</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>A CEO's office follows dozens of deliverables across functions. Slippage is usually found late, and the weekly status note takes hours to assemble by hand.</dd></div>
+          <div><dt>What I did</dt><dd>Built an Excel tracker with owners, milestones, deadlines and evidence-based updates. Formulas set each item's status: overdue, at risk when progress trails time used by 15 points, or stale when nobody has updated it for 7 days. The exception report and an action log for agreed SLT actions fill themselves.</dd></div>
+          <div><dt>Result</dt><dd>On an 18-item sample, it flagged 11 of 16 open items, 4 of them high priority, each with the issue and the intervention needed. Changing one date refreshes the whole report. 274 formulas, zero errors, no macros.</dd></div>
+        </dl>
+        <div class="stack"><span>Excel</span><span>INDEX/MATCH</span><span>COUNTIFS</span><span>Conditional formatting</span><span>Python (openpyxl)</span></div>
+        <div class="links">
+          <a href="Priority_Tracker_Project/Priority_Deliverables_Tracker.xlsx">Excel tracker</a>
+          <a href="https://github.com/tamzid29/tamzid29.github.io/tree/main/Priority_Tracker_Project" target="_blank" rel="noopener">Code &amp; README</a>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="kpis">
+          <div class="kpi"><b>18</b><span>deliverables tracked (sample data)</span></div>
+          <div class="kpi"><b>11</b><span>open items flagged for the weekly note</span></div>
+          <div class="kpi"><b>4</b><span>high-priority exceptions escalated</span></div>
+        </div>
+        <div class="panel">
+          <p class="panel-title">Exception report, generated by formula</p>
+<pre class="log"><b class="flag">OVERDUE</b>  5G rollout update     3 days late, 85% done
+<b class="flag">AT RISK</b>  Savings tracker       40% done, 81% of time used
+<b class="flag">STALE  </b>  B2B growth plan       no update for 14 days
+<span class="hi">&rarr; each row carries the intervention needed</span></pre>
+        </div>
+        <div class="panel">
+          <p class="panel-title">Weekly cycle</p>
+          <div class="flow"><span>Follow up owners</span><i>&rarr;</i><span>Update evidence</span><i>&rarr;</i><span>Set report date</span><i>&rarr;</i><span>Exceptions list</span><i>&rarr;</i><span>SLT note</span></div>
         </div>
       </div>
     </article>
@@ -488,9 +566,9 @@ footer { color: var(--fg-muted); font-size: 13px; padding-block: 0 40px; }
   <div class="wrap two">
     <div>
       <div class="block-head"><p class="eyebrow">Toolkit</p><h2>Tools I use</h2></div>
-      <div class="tool-group"><h3>Data &amp; code</h3><div class="stack"><span>SQL</span><span>Python</span><span>pandas</span><span>scikit-learn</span><span>R</span><span>Stata</span><span>Excel</span></div></div>
+      <div class="tool-group"><h3>Data &amp; code</h3><div class="stack"><span>SQL</span><span>Python</span><span>pandas</span><span>scikit-learn</span><span>R</span><span>Stata</span><span>Excel</span><span>PowerPoint</span><span>Power BI</span></div></div>
       <div class="tool-group"><h3>Collection &amp; ops</h3><div class="stack"><span>SurveyCTO</span><span>ODK</span><span>goRA tracker</span><span>Google Workspace</span><span>MS Office</span></div></div>
-      <div class="tool-group"><h3>Methods</h3><div class="stack"><span>Regression</span><span>Time series</span><span>Machine learning</span><span>SHAP / LIME</span><span>Hypothesis testing</span><span>Forecasting</span><span>Operations research</span></div></div>
+      <div class="tool-group"><h3>Methods</h3><div class="stack"><span>Regression</span><span>Time series</span><span>Machine learning</span><span>SHAP / LIME</span><span>Hypothesis testing</span><span>Forecasting</span><span>Scenario &amp; sensitivity analysis</span><span>Benchmarking</span><span>Operations research</span></div></div>
     </div>
     <div>
       <div class="block-head"><p class="eyebrow">Education &amp; credentials</p><h2>Background</h2></div>

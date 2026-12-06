@@ -32,3 +32,10 @@ An executive-style benchmarking exercise built only from public data: company re
 Operators define ARPU and subscribers differently, Banglalink publishes few Bangladesh-level metrics, and scenarios are illustrative ranges, not forecasts. This is an independent analysis and is not affiliated with any operator.
 
 *Tamzid Mashrur Ahmed, December 2026*
+
+## Rebuild
+
+```
+python build_model.py Telecom_Peer_Benchmark_Model.xlsx   # needs openpyxl
+node build_deck.js                                        # needs pptxgenjs
+```

@@ -1,5 +1,7 @@
 const pptxgen = require("pptxgenjs");
-const { applyTheme } = require("/root/.claude/skills/synced/09c03453-3c68-4efa-88ce-b053075903bd_5695a5fa-cbf8-4a1a-ba96-69d454f01c91/pptx/scripts/apply_theme.js");
+// Optional: a helper that writes THEME colours into the deck theme. Without it the deck still builds with default theme colours.
+let applyTheme = async () => {};
+try { ({ applyTheme } = require("./apply_theme.js")); } catch (e) {}
 
 const THEME = {
   name: "Telecom Benchmark",
